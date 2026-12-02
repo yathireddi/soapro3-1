@@ -12,6 +12,12 @@ public interface CourseClient {
     @GetMapping("/api/courses/{id}")
     CourseDto getCourseById(@PathVariable("id") Long id);
 
+    @GetMapping("/api/courses/{id}/recommendations")
+    java.util.List<CourseDto> getRecommendations(@PathVariable("id") Long id);
+
     @PutMapping("/api/courses/{id}/deduct-seat")
     CourseDto deductSeat(@PathVariable("id") Long id);
+
+    @PutMapping("/api/courses/{id}/release-seat")
+    CourseDto releaseSeat(@PathVariable("id") Long id);
 }

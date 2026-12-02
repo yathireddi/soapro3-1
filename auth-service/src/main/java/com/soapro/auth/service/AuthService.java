@@ -34,11 +34,15 @@ public class AuthService {
             throw new UserAlreadyExistsException("User with username " + request.getUsername() + " already exists");
         }
 
+        String role = (request.getRole() != null && !request.getRole().trim().isEmpty())
+                ? request.getRole().trim()
+                : "ROLE_STUDENT";
+
         User user = User.builder()
                 .username(request.getUsername())
                 .email(request.getEmail())
                 .password(passwordEncoder.encode(request.getPassword()))
-                .role("ROLE_STUDENT")
+                .role(role)
                 .build();
 
         User savedUser = userRepository.save(user);

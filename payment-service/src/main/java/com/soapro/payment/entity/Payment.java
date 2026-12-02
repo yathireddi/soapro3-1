@@ -24,6 +24,9 @@ public class Payment {
     @Column(name = "transaction_id", nullable = false, unique = true, length = 100)
     private String transactionId;
 
+    @Column(name = "idempotency_key", nullable = false, unique = true, length = 100)
+    private String idempotencyKey;
+
     @Column(nullable = false, length = 20)
     private String status; // SUCCESS, FAILED
 
@@ -33,12 +36,13 @@ public class Payment {
     public Payment() {
     }
 
-    public Payment(Long id, Long enrollmentId, BigDecimal amount, String paymentMethod, String transactionId, String status, LocalDateTime paymentDate) {
+    public Payment(Long id, Long enrollmentId, BigDecimal amount, String paymentMethod, String transactionId, String idempotencyKey, String status, LocalDateTime paymentDate) {
         this.id = id;
         this.enrollmentId = enrollmentId;
         this.amount = amount;
         this.paymentMethod = paymentMethod;
         this.transactionId = transactionId;
+        this.idempotencyKey = idempotencyKey;
         this.status = status;
         this.paymentDate = paymentDate;
     }
@@ -94,6 +98,14 @@ public class Payment {
         this.transactionId = transactionId;
     }
 
+    public String getIdempotencyKey() {
+        return idempotencyKey;
+    }
+
+    public void setIdempotencyKey(String idempotencyKey) {
+        this.idempotencyKey = idempotencyKey;
+    }
+
     public String getStatus() {
         return status;
     }
@@ -120,6 +132,7 @@ public class Payment {
         private BigDecimal amount;
         private String paymentMethod;
         private String transactionId;
+        private String idempotencyKey;
         private String status;
         private LocalDateTime paymentDate;
 
@@ -148,6 +161,11 @@ public class Payment {
             return this;
         }
 
+        public PaymentBuilder idempotencyKey(String idempotencyKey) {
+            this.idempotencyKey = idempotencyKey;
+            return this;
+        }
+
         public PaymentBuilder status(String status) {
             this.status = status;
             return this;
@@ -159,7 +177,7 @@ public class Payment {
         }
 
         public Payment build() {
-            return new Payment(id, enrollmentId, amount, paymentMethod, transactionId, status, paymentDate);
+            return new Payment(id, enrollmentId, amount, paymentMethod, transactionId, idempotencyKey, status, paymentDate);
         }
     }
 }

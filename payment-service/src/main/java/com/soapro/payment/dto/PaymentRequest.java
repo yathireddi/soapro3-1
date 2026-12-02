@@ -6,14 +6,16 @@ public class PaymentRequest {
     private Long enrollmentId;
     private BigDecimal amount;
     private String paymentMethod;
+    private String idempotencyKey;
 
     public PaymentRequest() {
     }
 
-    public PaymentRequest(Long enrollmentId, BigDecimal amount, String paymentMethod) {
+    public PaymentRequest(Long enrollmentId, BigDecimal amount, String paymentMethod, String idempotencyKey) {
         this.enrollmentId = enrollmentId;
         this.amount = amount;
         this.paymentMethod = paymentMethod;
+        this.idempotencyKey = idempotencyKey;
     }
 
     public Long getEnrollmentId() {
@@ -38,5 +40,13 @@ public class PaymentRequest {
 
     public void setPaymentMethod(String paymentMethod) {
         this.paymentMethod = paymentMethod;
+    }
+
+    public String getIdempotencyKey() {
+        return idempotencyKey;
+    }
+
+    public void setIdempotencyKey(String idempotencyKey) {
+        this.idempotencyKey = idempotencyKey;
     }
 }

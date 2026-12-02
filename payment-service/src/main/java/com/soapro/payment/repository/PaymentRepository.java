@@ -10,4 +10,7 @@ import java.util.Optional;
 public interface PaymentRepository extends JpaRepository<Payment, Long> {
     Optional<Payment> findByEnrollmentId(Long enrollmentId);
     boolean existsByEnrollmentId(Long enrollmentId);
+
+    Optional<Payment> findByIdempotencyKey(String idempotencyKey);
+    boolean existsByIdempotencyKey(String idempotencyKey);
 }

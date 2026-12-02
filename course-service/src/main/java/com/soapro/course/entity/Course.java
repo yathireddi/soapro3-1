@@ -24,6 +24,9 @@ public class Course {
     @Column(name = "total_seats", nullable = false)
     private Integer totalSeats;
 
+    @Column(name = "enrolled_seats", nullable = false)
+    private Integer enrolledSeats;
+
     @Column(name = "available_seats", nullable = false)
     private Integer availableSeats;
 
@@ -36,12 +39,13 @@ public class Course {
     public Course() {
     }
 
-    public Course(Long id, String courseCode, String title, String instructor, Integer totalSeats, Integer availableSeats, BigDecimal price, LocalDateTime createdAt) {
+    public Course(Long id, String courseCode, String title, String instructor, Integer totalSeats, Integer enrolledSeats, Integer availableSeats, BigDecimal price, LocalDateTime createdAt) {
         this.id = id;
         this.courseCode = courseCode;
         this.title = title;
         this.instructor = instructor;
         this.totalSeats = totalSeats;
+        this.enrolledSeats = enrolledSeats != null ? enrolledSeats : 0;
         this.availableSeats = availableSeats;
         this.price = price;
         this.createdAt = createdAt;
@@ -50,6 +54,12 @@ public class Course {
     @PrePersist
     protected void onCreate() {
         this.createdAt = LocalDateTime.now();
+        if (this.enrolledSeats == null) {
+            this.enrolledSeats = 0;
+        }
+        if (this.availableSeats == null && this.totalSeats != null) {
+            this.availableSeats = this.totalSeats - this.enrolledSeats;
+        }
     }
 
     public Long getId() {
@@ -92,6 +102,14 @@ public class Course {
         this.totalSeats = totalSeats;
     }
 
+    public Integer getEnrolledSeats() {
+        return enrolledSeats;
+    }
+
+    public void setEnrolledSeats(Integer enrolledSeats) {
+        this.enrolledSeats = enrolledSeats;
+    }
+
     public Integer getAvailableSeats() {
         return availableSeats;
     }
@@ -126,6 +144,7 @@ public class Course {
         private String title;
         private String instructor;
         private Integer totalSeats;
+        private Integer enrolledSeats;
         private Integer availableSeats;
         private BigDecimal price;
         private LocalDateTime createdAt;
@@ -155,6 +174,11 @@ public class Course {
             return this;
         }
 
+        public CourseBuilder enrolledSeats(Integer enrolledSeats) {
+            this.enrolledSeats = enrolledSeats;
+            return this;
+        }
+
         public CourseBuilder availableSeats(Integer availableSeats) {
             this.availableSeats = availableSeats;
             return this;
@@ -171,7 +195,7 @@ public class Course {
         }
 
         public Course build() {
-            return new Course(id, courseCode, title, instructor, totalSeats, availableSeats, price, createdAt);
+            return new Course(id, courseCode, title, instructor, totalSeats, enrolledSeats, availableSeats, price, createdAt);
         }
     }
 }

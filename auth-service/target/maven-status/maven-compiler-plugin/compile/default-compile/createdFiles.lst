@@ -4,7 +4,6 @@ com\soapro\auth\AuthApplication.class
 com\soapro\auth\dto\RegisterRequest.class
 com\soapro\auth\config\SecurityConfig.class
 com\soapro\auth\exception\UserAlreadyExistsException.class
-application.yml
 com\soapro\auth\security\JwtProvider.class
 com\soapro\auth\repository\UserRepository.class
 com\soapro\auth\dto\AuthResponse$AuthResponseBuilder.class

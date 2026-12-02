@@ -1,0 +1,1108 @@
+[
+  {
+    "name": "Eureka Apps Registry",
+    "method": "GET",
+    "url": "http://localhost:8761/eureka/apps",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 21.13,
+    "response": {
+      "applications": {
+        "versions__delta": "1",
+        "apps__hashcode": "UP_5_",
+        "application": [
+          {
+            "name": "ENROLLMENT-SERVICE",
+            "instance": [
+              {
+                "instanceId": "10.123.13.157:enrollment-service:8083",
+                "hostName": "10.123.13.157",
+                "app": "ENROLLMENT-SERVICE",
+                "ipAddr": "10.123.13.157",
+                "status": "UP",
+                "overriddenStatus": "UNKNOWN",
+                "port": {
+                  "$": 8083,
+                  "@enabled": "true"
+                },
+                "securePort": {
+                  "$": 443,
+                  "@enabled": "false"
+                },
+                "countryId": 1,
+                "dataCenterInfo": {
+                  "@class": "com.netflix.appinfo.InstanceInfo$DefaultDataCenterInfo",
+                  "name": "MyOwn"
+                },
+                "leaseInfo": {
+                  "renewalIntervalInSecs": 30,
+                  "durationInSecs": 90,
+                  "registrationTimestamp": 1793344654437,
+                  "lastRenewalTimestamp": 1793344654437,
+                  "evictionTimestamp": 0,
+                  "serviceUpTimestamp": 1793344654437
+                },
+                "metadata": {
+                  "management.port": "8083"
+                },
+                "homePageUrl": "http://10.123.13.157:8083/",
+                "statusPageUrl": "http://10.123.13.157:8083/actuator/info",
+                "healthCheckUrl": "http://10.123.13.157:8083/actuator/health",
+                "vipAddress": "enrollment-service",
+                "secureVipAddress": "enrollment-service",
+                "isCoordinatingDiscoveryServer": "false",
+                "lastUpdatedTimestamp": "1793344654437",
+                "lastDirtyTimestamp": "1793344654390",
+                "actionType": "ADDED"
+              }
+            ]
+          },
+          {
+            "name": "API-GATEWAY",
+            "instance": [
+              {
+                "instanceId": "10.123.13.157:api-gateway:8080",
+                "hostName": "10.123.13.157",
+                "app": "API-GATEWAY",
+                "ipAddr": "10.123.13.157",
+                "status": "UP",
+                "overriddenStatus": "UNKNOWN",
+                "port": {
+                  "$": 8080,
+                  "@enabled": "true"
+                },
+                "securePort": {
+                  "$": 443,
+                  "@enabled": "false"
+                },
+                "countryId": 1,
+                "dataCenterInfo": {
+                  "@class": "com.netflix.appinfo.InstanceInfo$DefaultDataCenterInfo",
+                  "name": "MyOwn"
+                },
+                "leaseInfo": {
+                  "renewalIntervalInSecs": 30,
+                  "durationInSecs": 90,
+                  "registrationTimestamp": 1793344669687,
+                  "lastRenewalTimestamp": 1793344669687,
+                  "evictionTimestamp": 0,
+                  "serviceUpTimestamp": 1793344669687
+                },
+                "metadata": {
+                  "management.port": "8080"
+                },
+                "homePageUrl": "http://10.123.13.157:8080/",
+                "statusPageUrl": "http://10.123.13.157:8080/actuator/info",
+                "healthCheckUrl": "http://10.123.13.157:8080/actuator/health",
+                "vipAddress": "api-gateway",
+                "secureVipAddress": "api-gateway",
+                "isCoordinatingDiscoveryServer": "false",
+                "lastUpdatedTimestamp": "1793344669687",
+                "lastDirtyTimestamp": "1793344669643",
+                "actionType": "ADDED"
+              }
+            ]
+          },
+          {
+            "name": "PAYMENT-SERVICE",
+            "instance": [
+              {
+                "instanceId": "10.123.13.157:payment-service:8084",
+                "hostName": "10.123.13.157",
+                "app": "PAYMENT-SERVICE",
+                "ipAddr": "10.123.13.157",
+                "status": "UP",
+                "overriddenStatus": "UNKNOWN",
+                "port": {
+                  "$": 8084,
+                  "@enabled": "true"
+                },
+                "securePort": {
+                  "$": 443,
+                  "@enabled": "false"
+                },
+                "countryId": 1,
+                "dataCenterInfo": {
+                  "@class": "com.netflix.appinfo.InstanceInfo$DefaultDataCenterInfo",
+                  "name": "MyOwn"
+                },
+                "leaseInfo": {
+                  "renewalIntervalInSecs": 30,
+                  "durationInSecs": 90,
+                  "registrationTimestamp": 1793344663359,
+                  "lastRenewalTimestamp": 1793344663359,
+                  "evictionTimestamp": 0,
+                  "serviceUpTimestamp": 1793344663359
+                },
+                "metadata": {
+                  "management.port": "8084"
+                },
+                "homePageUrl": "http://10.123.13.157:8084/",
+                "statusPageUrl": "http://10.123.13.157:8084/actuator/info",
+                "healthCheckUrl": "http://10.123.13.157:8084/actuator/health",
+                "vipAddress": "payment-service",
+                "secureVipAddress": "payment-service",
+                "isCoordinatingDiscoveryServer": "false",
+                "lastUpdatedTimestamp": "1793344663359",
+                "lastDirtyTimestamp": "1793344663312",
+                "actionType": "ADDED"
+              }
+            ]
+          },
+          {
+            "name": "AUTH-SERVICE",
+            "instance": [
+              {
+                "instanceId": "10.123.13.157:auth-service:8081",
+                "hostName": "10.123.13.157",
+                "app": "AUTH-SERVICE",
+                "ipAddr": "10.123.13.157",
+                "status": "UP",
+                "overriddenStatus": "UNKNOWN",
+                "port": {
+                  "$": 8081,
+                  "@enabled": "true"
+                },
+                "securePort": {
+                  "$": 443,
+                  "@enabled": "false"
+                },
+                "countryId": 1,
+                "dataCenterInfo": {
+                  "@class": "com.netflix.appinfo.InstanceInfo$DefaultDataCenterInfo",
+                  "name": "MyOwn"
+                },
+                "leaseInfo": {
+                  "renewalIntervalInSecs": 30,
+                  "durationInSecs": 90,
+                  "registrationTimestamp": 1793344628511,
+                  "lastRenewalTimestamp": 1793344748435,
+                  "evictionTimestamp": 0,
+                  "serviceUpTimestamp": 1793344628511
+                },
+                "metadata": {
+                  "management.port": "8081"
+                },
+                "homePageUrl": "http://10.123.13.157:8081/",
+                "statusPageUrl": "http://10.123.13.157:8081/actuator/info",
+                "healthCheckUrl": "http://10.123.13.157:8081/actuator/health",
+                "vipAddress": "auth-service",
+                "secureVipAddress": "auth-service",
+                "isCoordinatingDiscoveryServer": "false",
+                "lastUpdatedTimestamp": "1793344628511",
+                "lastDirtyTimestamp": "1793344628406",
+                "actionType": "ADDED"
+              }
+            ]
+          },
+          {
+            "name": "COURSE-SERVICE",
+            "instance": [
+              {
+                "instanceId": "10.123.13.157:course-service:8082",
+                "hostName": "10.123.13.157",
+                "app": "COURSE-SERVICE",
+                "ipAddr": "10.123.13.157",
+                "status": "UP",
+                "overriddenStatus": "UNKNOWN",
+                "port": {
+                  "$": 8082,
+                  "@enabled": "true"
+                },
+                "securePort": {
+                  "$": 443,
+                  "@enabled": "false"
+                },
+                "countryId": 1,
+                "dataCenterInfo": {
+                  "@class": "com.netflix.appinfo.InstanceInfo$DefaultDataCenterInfo",
+                  "name": "MyOwn"
+                },
+                "leaseInfo": {
+                  "renewalIntervalInSecs": 30,
+                  "durationInSecs": 90,
+                  "registrationTimestamp": 1793344645372,
+                  "lastRenewalTimestamp": 1793344765335,
+                  "evictionTimestamp": 0,
+                  "serviceUpTimestamp": 1793344645372
+                },
+                "metadata": {
+                  "management.port": "8082"
+                },
+                "homePageUrl": "http://10.123.13.157:8082/",
+                "statusPageUrl": "http://10.123.13.157:8082/actuator/info",
+                "healthCheckUrl": "http://10.123.13.157:8082/actuator/health",
+                "vipAddress": "course-service",
+                "secureVipAddress": "course-service",
+                "isCoordinatingDiscoveryServer": "false",
+                "lastUpdatedTimestamp": "1793344645372",
+                "lastDirtyTimestamp": "1793344645317",
+                "actionType": "ADDED"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Register Alice",
+    "method": "POST",
+    "url": "http://localhost:8080/api/auth/register",
+    "status_code": 409,
+    "expected": [
+      201,
+      409
+    ],
+    "success": true,
+    "elapsed_ms": 12.02,
+    "response": {
+      "error": "Conflict",
+      "message": "User with email alice@example.com already exists",
+      "timestamp": "2026-10-30T12:48:35.6966978",
+      "status": 409
+    }
+  },
+  {
+    "name": "Login Alice",
+    "method": "POST",
+    "url": "http://localhost:8080/api/auth/login",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 69.51,
+    "response": {
+      "token": "eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiUk9MRV9TVFVERU5UIiwidXNlcklkIjoxLCJlbWFpbCI6ImFsaWNlQGV4YW1wbGUuY29tIiwic3ViIjoiYWxpY2Vfc3R1ZGVudCIsImlhdCI6MTc5MzM0NDcxNSwiZXhwIjoxNzkzNDMxMTE1fQ.5E7k0PiLQZK7yGjjBP87NOZYC9wIu7A3_JnAz4uz70c",
+      "userId": 1,
+      "username": "alice_student",
+      "email": "alice@example.com",
+      "role": "ROLE_STUDENT",
+      "message": "Login successful"
+    }
+  },
+  {
+    "name": "Register Bob",
+    "method": "POST",
+    "url": "http://localhost:8080/api/auth/register",
+    "status_code": 409,
+    "expected": [
+      201,
+      409
+    ],
+    "success": true,
+    "elapsed_ms": 9.2,
+    "response": {
+      "error": "Conflict",
+      "message": "User with email bob@example.com already exists",
+      "timestamp": "2026-10-30T12:48:35.7763688",
+      "status": 409
+    }
+  },
+  {
+    "name": "Login Bob",
+    "method": "POST",
+    "url": "http://localhost:8080/api/auth/login",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 67.44,
+    "response": {
+      "token": "eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiUk9MRV9TVFVERU5UIiwidXNlcklkIjoyLCJlbWFpbCI6ImJvYkBleGFtcGxlLmNvbSIsInN1YiI6ImJvYl9zdHVkZW50IiwiaWF0IjoxNzkzMzQ0NzE1LCJleHAiOjE3OTM0MzExMTV9.1bk7cKddbuCCO_-USu_ifyaYV2kOGa7YcFN8bKAjQrQ",
+      "userId": 2,
+      "username": "bob_student",
+      "email": "bob@example.com",
+      "role": "ROLE_STUDENT",
+      "message": "Login successful"
+    }
+  },
+  {
+    "name": "Register Admin",
+    "method": "POST",
+    "url": "http://localhost:8080/api/auth/register",
+    "status_code": 409,
+    "expected": [
+      201,
+      409
+    ],
+    "success": true,
+    "elapsed_ms": 10.0,
+    "response": {
+      "error": "Conflict",
+      "message": "User with email admin@example.com already exists",
+      "timestamp": "2026-10-30T12:48:35.8557229",
+      "status": 409
+    }
+  },
+  {
+    "name": "Login Admin",
+    "method": "POST",
+    "url": "http://localhost:8080/api/auth/login",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 62.57,
+    "response": {
+      "token": "eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiUk9MRV9BRE1JTiIsInVzZXJJZCI6NSwiZW1haWwiOiJhZG1pbkBleGFtcGxlLmNvbSIsInN1YiI6ImFkbWluX3VzZXIiLCJpYXQiOjE3OTMzNDQ3MTUsImV4cCI6MTc5MzQzMTExNX0.OBmJXcasJcAxvjJF54kvljxC2MV3q0sdjk__YMQR9kA",
+      "userId": 5,
+      "username": "admin_user",
+      "email": "admin@example.com",
+      "role": "ROLE_ADMIN",
+      "message": "Login successful"
+    }
+  },
+  {
+    "name": "Validate Token Valid",
+    "method": "GET",
+    "url": "http://localhost:8080/api/auth/validate?token=eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiUk9MRV9TVFVERU5UIiwidXNlcklkIjoxLCJlbWFpbCI6ImFsaWNlQGV4YW1wbGUuY29tIiwic3ViIjoiYWxpY2Vfc3R1ZGVudCIsImlhdCI6MTc5MzM0NDcxNSwiZXhwIjoxNzkzNDMxMTE1fQ.5E7k0PiLQZK7yGjjBP87NOZYC9wIu7A3_JnAz4uz70c",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 7.44,
+    "response": true
+  },
+  {
+    "name": "Validate Token Invalid",
+    "method": "GET",
+    "url": "http://localhost:8080/api/auth/validate?token=invalid.jwt.token",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 7.82,
+    "response": false
+  },
+  {
+    "name": "Login Bad Password (401)",
+    "method": "POST",
+    "url": "http://localhost:8080/api/auth/login",
+    "status_code": 401,
+    "expected": [
+      401
+    ],
+    "success": true,
+    "elapsed_ms": 63.38,
+    "response": {
+      "error": "Unauthorized",
+      "message": "Invalid email or password",
+      "timestamp": "2026-10-30T12:48:35.9991801",
+      "status": 401
+    }
+  },
+  {
+    "name": "Gateway No Auth Header (401)",
+    "method": "GET",
+    "url": "http://localhost:8080/api/courses",
+    "status_code": 401,
+    "expected": [
+      401
+    ],
+    "success": true,
+    "elapsed_ms": 2.05,
+    "response": ""
+  },
+  {
+    "name": "Gateway Malformed Auth Header (401)",
+    "method": "GET",
+    "url": "http://localhost:8080/api/courses",
+    "status_code": 401,
+    "expected": [
+      401
+    ],
+    "success": true,
+    "elapsed_ms": 1.85,
+    "response": ""
+  },
+  {
+    "name": "Gateway Invalid Signature (401)",
+    "method": "GET",
+    "url": "http://localhost:8080/api/courses",
+    "status_code": 401,
+    "expected": [
+      401
+    ],
+    "success": true,
+    "elapsed_ms": 4.09,
+    "response": ""
+  },
+  {
+    "name": "Direct Port 8083 No Auth (401)",
+    "method": "POST",
+    "url": "http://localhost:8083/api/enrollments",
+    "status_code": 401,
+    "expected": [
+      401,
+      403
+    ],
+    "success": true,
+    "elapsed_ms": 4.86,
+    "response": {
+      "error": "Unauthorized",
+      "message": "Authentication required. Missing authenticated user identity.",
+      "timestamp": "2026-10-30T12:48:36.0141822",
+      "status": 401
+    }
+  },
+  {
+    "name": "Direct Port 8083 Spoofed Headers Rejected (401)",
+    "method": "GET",
+    "url": "http://localhost:8083/api/enrollments/1",
+    "status_code": 401,
+    "expected": [
+      401
+    ],
+    "success": true,
+    "elapsed_ms": 2.84,
+    "response": {
+      "error": "Unauthorized",
+      "message": "Authentication required. Missing authenticated user identity.",
+      "timestamp": "2026-10-30T12:48:36.0171841",
+      "status": 401
+    }
+  },
+  {
+    "name": "Direct Port 8083 With Valid Bearer Token (200)",
+    "method": "GET",
+    "url": "http://localhost:8083/api/enrollments/1",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 17.66,
+    "response": {
+      "id": 1,
+      "studentId": 1,
+      "courseId": 1,
+      "courseCode": "CS101",
+      "courseTitle": "Distributed Systems & Microservices",
+      "coursePrice": 299.99,
+      "status": "COMPLETED",
+      "createdAt": "2026-10-27T11:58:19.516951"
+    }
+  },
+  {
+    "name": "Direct Port 8084 With Valid Bearer Token (200)",
+    "method": "GET",
+    "url": "http://localhost:8084/api/payments/1",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 22.71,
+    "response": {
+      "id": 1,
+      "enrollmentId": 1,
+      "amount": 299.99,
+      "paymentMethod": "CREDIT_CARD",
+      "transactionId": "TXN-2E5D2311",
+      "status": "SUCCESS",
+      "paymentDate": "2026-10-27T11:59:12.233546",
+      "message": "Payment details retrieved successfully"
+    }
+  },
+  {
+    "name": "Direct Port 8084 Spoofed Headers Rejected (401)",
+    "method": "GET",
+    "url": "http://localhost:8084/api/payments/1",
+    "status_code": 401,
+    "expected": [
+      401
+    ],
+    "success": true,
+    "elapsed_ms": 2.97,
+    "response": {
+      "error": "Unauthorized",
+      "message": "Authentication required. Missing user identity.",
+      "timestamp": "2026-10-30T12:48:36.0619174",
+      "status": 401
+    }
+  },
+  {
+    "name": "Get All Courses",
+    "method": "GET",
+    "url": "http://localhost:8080/api/courses",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 12.04,
+    "response": [
+      {
+        "id": 3,
+        "courseCode": "CS103",
+        "title": "Database Management Systems",
+        "instructor": "Dr. Edgar Codd",
+        "totalSeats": 40,
+        "enrolledSeats": 0,
+        "availableSeats": 40,
+        "price": 199.99
+      },
+      {
+        "id": 2,
+        "courseCode": "CS102",
+        "title": "Cloud Native Architecture",
+        "instructor": "Prof. Grace Hopper",
+        "totalSeats": 25,
+        "enrolledSeats": 2,
+        "availableSeats": 23,
+        "price": 349.99
+      },
+      {
+        "id": 4,
+        "courseCode": "CS3882",
+        "title": "Advanced Cloud Security",
+        "instructor": "Prof. Turing",
+        "totalSeats": 20,
+        "enrolledSeats": 1,
+        "availableSeats": 19,
+        "price": 149.99
+      },
+      {
+        "id": 5,
+        "courseCode": "CS4193",
+        "title": "Advanced Cloud Security",
+        "instructor": "Prof. Turing",
+        "totalSeats": 20,
+        "enrolledSeats": 1,
+        "availableSeats": 19,
+        "price": 149.99
+      },
+      {
+        "id": 6,
+        "courseCode": "CS4693",
+        "title": "Advanced Cloud Security",
+        "instructor": "Prof. Turing",
+        "totalSeats": 20,
+        "enrolledSeats": 0,
+        "availableSeats": 20,
+        "price": 149.99
+      },
+      {
+        "id": 1,
+        "courseCode": "CS101",
+        "title": "Distributed Systems & Microservices",
+        "instructor": "Dr. Alan Turing",
+        "totalSeats": 30,
+        "enrolledSeats": 3,
+        "availableSeats": 27,
+        "price": 299.99
+      }
+    ]
+  },
+  {
+    "name": "Get Course 1 by ID",
+    "method": "GET",
+    "url": "http://localhost:8080/api/courses/1",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 11.31,
+    "response": {
+      "id": 1,
+      "courseCode": "CS101",
+      "title": "Distributed Systems & Microservices",
+      "instructor": "Dr. Alan Turing",
+      "totalSeats": 30,
+      "enrolledSeats": 3,
+      "availableSeats": 27,
+      "price": 299.99
+    }
+  },
+  {
+    "name": "Get Course 9999 (404)",
+    "method": "GET",
+    "url": "http://localhost:8080/api/courses/9999",
+    "status_code": 404,
+    "expected": [
+      404
+    ],
+    "success": true,
+    "elapsed_ms": 11.89,
+    "response": {
+      "error": "Not Found",
+      "message": "Course with ID 9999 not found",
+      "timestamp": "2026-10-30T12:48:36.0972273",
+      "status": 404
+    }
+  },
+  {
+    "name": "Create New Course",
+    "method": "POST",
+    "url": "http://localhost:8080/api/courses",
+    "status_code": 201,
+    "expected": [
+      201
+    ],
+    "success": true,
+    "elapsed_ms": 21.62,
+    "response": {
+      "id": 7,
+      "courseCode": "CS4716",
+      "title": "Advanced Cloud Security",
+      "instructor": "Prof. Turing",
+      "totalSeats": 20,
+      "enrolledSeats": 0,
+      "availableSeats": 20,
+      "price": 149.99
+    }
+  },
+  {
+    "name": "Enroll Bob in New Course",
+    "method": "POST",
+    "url": "http://localhost:8080/api/enrollments",
+    "status_code": 201,
+    "expected": [
+      201
+    ],
+    "success": true,
+    "elapsed_ms": 21.65,
+    "response": {
+      "id": 8,
+      "studentId": 2,
+      "courseId": 7,
+      "courseCode": "CS4716",
+      "courseTitle": "Advanced Cloud Security",
+      "coursePrice": 149.99,
+      "status": "PENDING_PAYMENT",
+      "createdAt": "2026-10-30T12:48:36.1394205"
+    }
+  },
+  {
+    "name": "Prevent Duplicate Enrollment (409)",
+    "method": "POST",
+    "url": "http://localhost:8080/api/enrollments",
+    "status_code": 409,
+    "expected": [
+      409
+    ],
+    "success": true,
+    "elapsed_ms": 14.38,
+    "response": {
+      "error": "Duplicate Enrollment",
+      "message": "Student 2 is already enrolled in Course 7",
+      "timestamp": "2026-10-30T12:48:36.1560535",
+      "status": 409
+    }
+  },
+  {
+    "name": "Alice accessing Bob's enrollment (403)",
+    "method": "GET",
+    "url": "http://localhost:8080/api/enrollments/8",
+    "status_code": 403,
+    "expected": [
+      403
+    ],
+    "success": true,
+    "elapsed_ms": 13.32,
+    "response": {
+      "error": "Forbidden",
+      "message": "Access denied. You can only view your own enrollments.",
+      "timestamp": "2026-10-30T12:48:36.1704167",
+      "status": 403
+    }
+  },
+  {
+    "name": "Bob accessing own enrollment (200)",
+    "method": "GET",
+    "url": "http://localhost:8080/api/enrollments/8",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 20.28,
+    "response": {
+      "id": 8,
+      "studentId": 2,
+      "courseId": 7,
+      "courseCode": "CS4716",
+      "courseTitle": "Advanced Cloud Security",
+      "coursePrice": 149.99,
+      "status": "PENDING_PAYMENT",
+      "createdAt": "2026-10-30T12:48:36.139421"
+    }
+  },
+  {
+    "name": "Admin accessing Bob's enrollment (200)",
+    "method": "GET",
+    "url": "http://localhost:8080/api/enrollments/8",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 16.67,
+    "response": {
+      "id": 8,
+      "studentId": 2,
+      "courseId": 7,
+      "courseCode": "CS4716",
+      "courseTitle": "Advanced Cloud Security",
+      "coursePrice": 149.99,
+      "status": "PENDING_PAYMENT",
+      "createdAt": "2026-10-30T12:48:36.139421"
+    }
+  },
+  {
+    "name": "Get My Enrollments (Bob)",
+    "method": "GET",
+    "url": "http://localhost:8080/api/enrollments/my",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 37.83,
+    "response": [
+      {
+        "id": 5,
+        "studentId": 2,
+        "courseId": 4,
+        "courseCode": "CS3882",
+        "courseTitle": "Advanced Cloud Security",
+        "coursePrice": 149.99,
+        "status": "COMPLETED",
+        "createdAt": "2026-10-30T12:34:42.841557"
+      },
+      {
+        "id": 6,
+        "studentId": 2,
+        "courseId": 5,
+        "courseCode": "CS4193",
+        "courseTitle": "Advanced Cloud Security",
+        "coursePrice": 149.99,
+        "status": "COMPLETED",
+        "createdAt": "2026-10-30T12:39:53.639739"
+      },
+      {
+        "id": 7,
+        "studentId": 2,
+        "courseId": 1,
+        "courseCode": "CS101",
+        "courseTitle": "Distributed Systems & Microservices",
+        "coursePrice": 299.99,
+        "status": "PENDING_PAYMENT",
+        "createdAt": "2026-10-30T12:48:29.84115"
+      },
+      {
+        "id": 8,
+        "studentId": 2,
+        "courseId": 7,
+        "courseCode": "CS4716",
+        "courseTitle": "Advanced Cloud Security",
+        "coursePrice": 149.99,
+        "status": "PENDING_PAYMENT",
+        "createdAt": "2026-10-30T12:48:36.139421"
+      }
+    ]
+  },
+  {
+    "name": "Student Unauthorized Status Update (403)",
+    "method": "PUT",
+    "url": "http://localhost:8080/api/enrollments/8/status?status=COMPLETED",
+    "status_code": 403,
+    "expected": [
+      403
+    ],
+    "success": true,
+    "elapsed_ms": 15.2,
+    "response": {
+      "error": "Forbidden",
+      "message": "Access denied. Enrollment status updates are restricted to internal payment workflows or administrators.",
+      "timestamp": "2026-10-30T12:48:36.2623984",
+      "status": 403
+    }
+  },
+  {
+    "name": "Forged X-Internal-Call via Gateway (403)",
+    "method": "PUT",
+    "url": "http://localhost:8080/api/enrollments/8/status?status=COMPLETED",
+    "status_code": 403,
+    "expected": [
+      403
+    ],
+    "success": true,
+    "elapsed_ms": 11.29,
+    "response": {
+      "error": "Forbidden",
+      "message": "Access denied. Enrollment status updates are restricted to internal payment workflows or administrators.",
+      "timestamp": "2026-10-30T12:48:36.2744531",
+      "status": 403
+    }
+  },
+  {
+    "name": "Forged X-Internal-Call to Port 8083 (403)",
+    "method": "PUT",
+    "url": "http://localhost:8083/api/enrollments/8/status?status=COMPLETED",
+    "status_code": 403,
+    "expected": [
+      403
+    ],
+    "success": true,
+    "elapsed_ms": 6.04,
+    "response": {
+      "error": "Forbidden",
+      "message": "Access denied. Enrollment status updates are restricted to internal payment workflows or administrators.",
+      "timestamp": "2026-10-30T12:48:36.2814687",
+      "status": 403
+    }
+  },
+  {
+    "name": "Alice paying for Bob's enrollment (403)",
+    "method": "POST",
+    "url": "http://localhost:8080/api/payments",
+    "status_code": 403,
+    "expected": [
+      403
+    ],
+    "success": true,
+    "elapsed_ms": 50.37,
+    "response": {
+      "error": "Forbidden",
+      "message": "Access denied. You can only pay for your own enrollment.",
+      "timestamp": "2026-10-30T12:48:36.3311196",
+      "status": 403
+    }
+  },
+  {
+    "name": "Missing Idempotency Key (400)",
+    "method": "POST",
+    "url": "http://localhost:8080/api/payments",
+    "status_code": 400,
+    "expected": [
+      400
+    ],
+    "success": true,
+    "elapsed_ms": 13.15,
+    "response": {
+      "error": "Invalid Payment",
+      "message": "Idempotency key is required for payment creation",
+      "timestamp": "2026-10-30T12:48:36.3447152",
+      "status": 400
+    }
+  },
+  {
+    "name": "Payment Fee Mismatch (400)",
+    "method": "POST",
+    "url": "http://localhost:8080/api/payments",
+    "status_code": 400,
+    "expected": [
+      400
+    ],
+    "success": true,
+    "elapsed_ms": 90.56,
+    "response": {
+      "error": "Invalid Payment",
+      "message": "Payment amount mismatch. Required course fee is 149.99, but provided: 10.0",
+      "timestamp": "2026-10-30T12:48:36.4358823",
+      "status": 400
+    }
+  },
+  {
+    "name": "Payment Nonexistent Enrollment (400)",
+    "method": "POST",
+    "url": "http://localhost:8080/api/payments",
+    "status_code": 400,
+    "expected": [
+      400
+    ],
+    "success": true,
+    "elapsed_ms": 16.7,
+    "response": {
+      "error": "Invalid Payment",
+      "message": "Enrollment ID 99999 not found",
+      "timestamp": "2026-10-30T12:48:36.4537945",
+      "status": 400
+    }
+  },
+  {
+    "name": "Process Successful Payment",
+    "method": "POST",
+    "url": "http://localhost:8080/api/payments",
+    "status_code": 201,
+    "expected": [
+      201
+    ],
+    "success": true,
+    "elapsed_ms": 70.64,
+    "response": {
+      "id": 7,
+      "enrollmentId": 8,
+      "amount": 149.99,
+      "paymentMethod": "CREDIT_CARD",
+      "transactionId": "TXN-99E22EC8",
+      "status": "SUCCESS",
+      "paymentDate": "2026-10-30T12:48:36.4807907",
+      "message": "Payment processed successfully. Enrollment status updated to COMPLETED."
+    }
+  },
+  {
+    "name": "Idempotent Re-submission (200/201)",
+    "method": "POST",
+    "url": "http://localhost:8080/api/payments",
+    "status_code": 201,
+    "expected": [
+      200,
+      201
+    ],
+    "success": true,
+    "elapsed_ms": 19.85,
+    "response": {
+      "id": 7,
+      "enrollmentId": 8,
+      "amount": 149.99,
+      "paymentMethod": "CREDIT_CARD",
+      "transactionId": "TXN-99E22EC8",
+      "status": "SUCCESS",
+      "paymentDate": "2026-10-30T12:48:36.480791",
+      "message": "Idempotent payment retrieved successfully (duplicate submission)."
+    }
+  },
+  {
+    "name": "Student A reusing Student B's key (403)",
+    "method": "POST",
+    "url": "http://localhost:8080/api/payments",
+    "status_code": 403,
+    "expected": [
+      403
+    ],
+    "success": true,
+    "elapsed_ms": 14.87,
+    "response": {
+      "error": "Forbidden",
+      "message": "Access denied. You can only pay for your own enrollment.",
+      "timestamp": "2026-10-30T12:48:36.5603167",
+      "status": 403
+    }
+  },
+  {
+    "name": "Key Reuse Different Amount (400)",
+    "method": "POST",
+    "url": "http://localhost:8080/api/payments",
+    "status_code": 400,
+    "expected": [
+      400
+    ],
+    "success": true,
+    "elapsed_ms": 19.58,
+    "response": {
+      "error": "Invalid Payment",
+      "message": "Idempotency key reuse violation: Key already used with different enrollment ID or amount.",
+      "timestamp": "2026-10-30T12:48:36.5802128",
+      "status": 400
+    }
+  },
+  {
+    "name": "Duplicate Payment Completed Enrollment (409)",
+    "method": "POST",
+    "url": "http://localhost:8080/api/payments",
+    "status_code": 409,
+    "expected": [
+      409
+    ],
+    "success": true,
+    "elapsed_ms": 23.9,
+    "response": {
+      "error": "Duplicate Payment",
+      "message": "Payment already processed for enrollment ID 8",
+      "timestamp": "2026-10-30T12:48:36.6044982",
+      "status": 409
+    }
+  },
+  {
+    "name": "Verify Enrollment Status COMPLETED",
+    "method": "GET",
+    "url": "http://localhost:8080/api/enrollments/8",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 13.19,
+    "response": {
+      "id": 8,
+      "studentId": 2,
+      "courseId": 7,
+      "courseCode": "CS4716",
+      "courseTitle": "Advanced Cloud Security",
+      "coursePrice": 149.99,
+      "status": "COMPLETED",
+      "createdAt": "2026-10-30T12:48:36.139421"
+    }
+  },
+  {
+    "name": "Get Payment by ID (Owner Bob)",
+    "method": "GET",
+    "url": "http://localhost:8080/api/payments/7",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 19.87,
+    "response": {
+      "id": 7,
+      "enrollmentId": 8,
+      "amount": 149.99,
+      "paymentMethod": "CREDIT_CARD",
+      "transactionId": "TXN-99E22EC8",
+      "status": "SUCCESS",
+      "paymentDate": "2026-10-30T12:48:36.480791",
+      "message": "Payment details retrieved successfully"
+    }
+  },
+  {
+    "name": "Get Payment by ID (Unauthorized Alice 403)",
+    "method": "GET",
+    "url": "http://localhost:8080/api/payments/7",
+    "status_code": 403,
+    "expected": [
+      403
+    ],
+    "success": true,
+    "elapsed_ms": 13.62,
+    "response": {
+      "error": "Forbidden",
+      "message": "Access denied. You can only view your own payment records.",
+      "timestamp": "2026-10-30T12:48:36.6522062",
+      "status": 403
+    }
+  },
+  {
+    "name": "Get Payment by ID (Admin Override 200)",
+    "method": "GET",
+    "url": "http://localhost:8080/api/payments/7",
+    "status_code": 200,
+    "expected": [
+      200
+    ],
+    "success": true,
+    "elapsed_ms": 9.97,
+    "response": {
+      "id": 7,
+      "enrollmentId": 8,
+      "amount": 149.99,
+      "paymentMethod": "CREDIT_CARD",
+      "transactionId": "TXN-99E22EC8",
+      "status": "SUCCESS",
+      "paymentDate": "2026-10-30T12:48:36.480791",
+      "message": "Payment details retrieved successfully"
+    }
+  }
+]

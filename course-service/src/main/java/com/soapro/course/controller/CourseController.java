@@ -30,13 +30,46 @@ public class CourseController {
         return ResponseEntity.ok(courseService.getCourseById(id));
     }
 
+    @GetMapping("/{id}/recommendations")
+    public ResponseEntity<List<CourseDto>> recommendAlternatives(@PathVariable("id") Long id) {
+        return ResponseEntity.ok(courseService.recommendAlternatives(id));
+    }
+
+    private void requireAdmin(String role, String gatewayAuth) {
+        if (!"soapro-gateway-verified-token".equals(gatewayAuth)) {
+            throw new org.springframework.web.server.ResponseStatusException(HttpStatus.UNAUTHORIZED, "Request must pass through the API Gateway");
+        }
+        if (!"ROLE_ADMIN".equals(role) && !"ADMIN".equals(role)) {
+            throw new org.springframework.web.server.ResponseStatusException(HttpStatus.FORBIDDEN, "Admin role required");
+        }
+    }
+
     @PostMapping
-    public ResponseEntity<CourseDto> createCourse(@RequestBody CourseDto dto) {
+    public ResponseEntity<CourseDto> createCourse(@RequestBody CourseDto dto, @RequestHeader(value = "X-User-Role", required = false) String role, @RequestHeader(value = "X-Gateway-Auth", required = false) String gatewayAuth) {
+        requireAdmin(role, gatewayAuth);
         return ResponseEntity.status(HttpStatus.CREATED).body(courseService.createCourse(dto));
+    }
+
+    @PutMapping("/{id}")
+    public ResponseEntity<CourseDto> updateCourse(@PathVariable("id") Long id, @RequestBody CourseDto dto, @RequestHeader(value = "X-User-Role", required = false) String role, @RequestHeader(value = "X-Gateway-Auth", required = false) String gatewayAuth) {
+        requireAdmin(role, gatewayAuth);
+        return ResponseEntity.ok(courseService.updateCourse(id, dto));
+    }
+
+    @DeleteMapping("/{id}")
+    public ResponseEntity<Void> deleteCourse(@PathVariable("id") Long id, @RequestHeader(value = "X-User-Role", required = false) String role, @RequestHeader(value = "X-Gateway-Auth", required = false) String gatewayAuth) {
+        requireAdmin(role, gatewayAuth);
+        courseService.deleteCourse(id);
+        return ResponseEntity.noContent().build();
     }
 
     @PutMapping("/{id}/deduct-seat")
     public ResponseEntity<CourseDto> deductSeat(@PathVariable("id") Long id) {
         return ResponseEntity.ok(courseService.deductSeat(id));
+    }
+
+    @PutMapping("/{id}/release-seat")
+    public ResponseEntity<CourseDto> releaseSeat(@PathVariable("id") Long id) {
+        return ResponseEntity.ok(courseService.releaseSeat(id));
     }
 }

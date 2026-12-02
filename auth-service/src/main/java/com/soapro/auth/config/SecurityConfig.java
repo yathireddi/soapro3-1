@@ -25,7 +25,7 @@ public class SecurityConfig {
             .csrf(AbstractHttpConfigurer::disable)
             .headers(headers -> headers.frameOptions(HeadersConfigurer.FrameOptionsConfig::disable))
             .authorizeHttpRequests(auth -> auth
-                .requestMatchers("/api/auth/**", "/h2-console/**", "/actuator/**").permitAll()
+                .requestMatchers("/api/auth/**", "/api/users/**", "/h2-console/**", "/actuator/**").permitAll()
                 .anyRequest().authenticated()
             );
 

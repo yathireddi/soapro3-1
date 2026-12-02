@@ -1,5 +1,6 @@
 package com.soapro.enrollment.dto;
 
+import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 public class EnrollmentResponse {
@@ -8,18 +9,20 @@ public class EnrollmentResponse {
     private Long courseId;
     private String courseCode;
     private String courseTitle;
+    private BigDecimal coursePrice;
     private String status;
     private LocalDateTime createdAt;
 
     public EnrollmentResponse() {
     }
 
-    public EnrollmentResponse(Long id, Long studentId, Long courseId, String courseCode, String courseTitle, String status, LocalDateTime createdAt) {
+    public EnrollmentResponse(Long id, Long studentId, Long courseId, String courseCode, String courseTitle, BigDecimal coursePrice, String status, LocalDateTime createdAt) {
         this.id = id;
         this.studentId = studentId;
         this.courseId = courseId;
         this.courseCode = courseCode;
         this.courseTitle = courseTitle;
+        this.coursePrice = coursePrice;
         this.status = status;
         this.createdAt = createdAt;
     }
@@ -64,6 +67,14 @@ public class EnrollmentResponse {
         this.courseTitle = courseTitle;
     }
 
+    public BigDecimal getCoursePrice() {
+        return coursePrice;
+    }
+
+    public void setCoursePrice(BigDecimal coursePrice) {
+        this.coursePrice = coursePrice;
+    }
+
     public String getStatus() {
         return status;
     }
@@ -90,6 +101,7 @@ public class EnrollmentResponse {
         private Long courseId;
         private String courseCode;
         private String courseTitle;
+        private BigDecimal coursePrice;
         private String status;
         private LocalDateTime createdAt;
 
@@ -118,6 +130,11 @@ public class EnrollmentResponse {
             return this;
         }
 
+        public EnrollmentResponseBuilder coursePrice(BigDecimal coursePrice) {
+            this.coursePrice = coursePrice;
+            return this;
+        }
+
         public EnrollmentResponseBuilder status(String status) {
             this.status = status;
             return this;
@@ -129,7 +146,7 @@ public class EnrollmentResponse {
         }
 
         public EnrollmentResponse build() {
-            return new EnrollmentResponse(id, studentId, courseId, courseCode, courseTitle, status, createdAt);
+            return new EnrollmentResponse(id, studentId, courseId, courseCode, courseTitle, coursePrice, status, createdAt);
         }
     }
 }

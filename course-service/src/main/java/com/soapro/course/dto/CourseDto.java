@@ -8,18 +8,20 @@ public class CourseDto {
     private String title;
     private String instructor;
     private Integer totalSeats;
+    private Integer enrolledSeats;
     private Integer availableSeats;
     private BigDecimal price;
 
     public CourseDto() {
     }
 
-    public CourseDto(Long id, String courseCode, String title, String instructor, Integer totalSeats, Integer availableSeats, BigDecimal price) {
+    public CourseDto(Long id, String courseCode, String title, String instructor, Integer totalSeats, Integer enrolledSeats, Integer availableSeats, BigDecimal price) {
         this.id = id;
         this.courseCode = courseCode;
         this.title = title;
         this.instructor = instructor;
         this.totalSeats = totalSeats;
+        this.enrolledSeats = enrolledSeats != null ? enrolledSeats : 0;
         this.availableSeats = availableSeats;
         this.price = price;
     }
@@ -64,6 +66,14 @@ public class CourseDto {
         this.totalSeats = totalSeats;
     }
 
+    public Integer getEnrolledSeats() {
+        return enrolledSeats;
+    }
+
+    public void setEnrolledSeats(Integer enrolledSeats) {
+        this.enrolledSeats = enrolledSeats;
+    }
+
     public Integer getAvailableSeats() {
         return availableSeats;
     }
@@ -90,6 +100,7 @@ public class CourseDto {
         private String title;
         private String instructor;
         private Integer totalSeats;
+        private Integer enrolledSeats;
         private Integer availableSeats;
         private BigDecimal price;
 
@@ -118,6 +129,11 @@ public class CourseDto {
             return this;
         }
 
+        public CourseDtoBuilder enrolledSeats(Integer enrolledSeats) {
+            this.enrolledSeats = enrolledSeats;
+            return this;
+        }
+
         public CourseDtoBuilder availableSeats(Integer availableSeats) {
             this.availableSeats = availableSeats;
             return this;
@@ -129,7 +145,7 @@ public class CourseDto {
         }
 
         public CourseDto build() {
-            return new CourseDto(id, courseCode, title, instructor, totalSeats, availableSeats, price);
+            return new CourseDto(id, courseCode, title, instructor, totalSeats, enrolledSeats, availableSeats, price);
         }
     }
 }

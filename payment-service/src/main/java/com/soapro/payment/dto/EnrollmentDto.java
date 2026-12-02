@@ -1,5 +1,6 @@
 package com.soapro.payment.dto;
 
+import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 public class EnrollmentDto {
@@ -8,18 +9,20 @@ public class EnrollmentDto {
     private Long courseId;
     private String courseCode;
     private String courseTitle;
+    private BigDecimal coursePrice;
     private String status;
     private LocalDateTime createdAt;
 
     public EnrollmentDto() {
     }
 
-    public EnrollmentDto(Long id, Long studentId, Long courseId, String courseCode, String courseTitle, String status, LocalDateTime createdAt) {
+    public EnrollmentDto(Long id, Long studentId, Long courseId, String courseCode, String courseTitle, BigDecimal coursePrice, String status, LocalDateTime createdAt) {
         this.id = id;
         this.studentId = studentId;
         this.courseId = courseId;
         this.courseCode = courseCode;
         this.courseTitle = courseTitle;
+        this.coursePrice = coursePrice;
         this.status = status;
         this.createdAt = createdAt;
     }
@@ -62,6 +65,14 @@ public class EnrollmentDto {
 
     public void setCourseTitle(String courseTitle) {
         this.courseTitle = courseTitle;
+    }
+
+    public BigDecimal getCoursePrice() {
+        return coursePrice;
+    }
+
+    public void setCoursePrice(BigDecimal coursePrice) {
+        this.coursePrice = coursePrice;
     }
 
     public String getStatus() {
