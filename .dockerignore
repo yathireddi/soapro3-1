@@ -1,0 +1,11 @@
+**/target/
+**/bin/
+.env
+.env.*
+!.env.example
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+verification_results.json
+*.log
